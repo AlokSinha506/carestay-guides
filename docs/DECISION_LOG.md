@@ -1,0 +1,13 @@
+# Decision Log — Independent Hotel-Affiliate SEO Pilot (`CareStay Guides`)
+
+All dates in UTC (`2026-12-27`) unless noted.
+
+| ID | Date | Decision | Rationale | Status |
+|---|---|---|---|---|
+| D-01 | 2026-12-27 | **Workspace & Non-Overwrite Check** | Inspected `/home/antigravity`; no existing sites, drafts, or connected plugins found. Created isolated pilot directory `/home/antigravity/hotel-affiliate-pilot/`. | Completed |
+| D-02 | 2026-12-27 | **Audience & Sub-Niche Selection** | Chose **patients, caregivers, and visiting families traveling to major US destination medical centers** instead of generic city leisure queries (e.g. "best hotels in Nashville"). Rationale: year-round low-seasonality demand, longer average stays (3–7+ nights), high-friction practical intent (skyways, shuttles, kitchens, accessibility), and observed page-1 presence of independent niche sites. | Completed |
+| D-03 | 2026-12-27 | **Pilot Cities (3 Guides)** | Selected **Rochester, MN (Mayo Clinic)**, **Cleveland, OH (Cleveland Clinic)**, and **Houston, TX (MD Anderson / Texas Medical Center)** based on observed SERP feasibility and distinct logistics (skyway/subway vs. on-campus walkway vs. skybridge/3-mile shuttles). | Completed |
+| D-04 | 2026-12-27 | **Primary Affiliate Partner Recommendation** | Recommend **Expedia Group Travel Creator Program** (4% hotel commission, 30-day cookie) as primary and **Booking.com Affiliate Partner Program** (via CJ/Awin, up to ~4% / tiered share, short session/24h–30d depending on network) or **Travelpayouts** ($50 threshold) as backup. Stay22 noted as optional map/converter (7-day post-checkout validation, $100 PayPal threshold) but lower net share. **Do not assume $25/booking**; model exact funnel math. | Proposed (Pending User Approval) |
+| D-05 | 2026-12-27 | **Static-First Architecture** | Chose semantic HTML5 + responsive CSS + minimal vanilla JS (for mobile nav & table filter) + Node.js/Python verification suite, rather than heavy JS frameworks. Rationale: zero-bloat speed, predictable canonical/schema/sitemap output, easy deployment to Cloudflare Pages / Vercel / Cloud Run. | Completed |
+| D-06 | 2026-12-27 | **Placeholder-First Monetization** | All outbound booking CTAs route through `/go/<slug>.html` with explicit `PARTNER_ID_PENDING` placeholders and FTC disclosures. No fake live availability, no invented prices, no unverified ratings. | Completed |
+| D-07 | 2026-12-27 | **Approval Gates** | No affiliate applications, domain purchases, live deployments, or paid spend executed autonomously. All external actions queued for user approval in `docs/04-LAUNCH-AND-90-DAY-PLAN.md`. | Blocked on User Approval |
